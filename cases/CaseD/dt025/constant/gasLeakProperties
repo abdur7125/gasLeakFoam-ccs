@@ -1,0 +1,54 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2312                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      gasLeakProperties;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+crackType   mud;      
+uL          2e-4;
+uG          0.001;      
+q           4e5;          
+rhoCp       4e6;
+Csat0       0.5;
+gammaT      0.03;
+Tref        283.15;
+xMin        0.46;
+xMax        0.54;
+yIface      0.4;
+
+sand  
+{
+    De 1e-6; 
+    ke 1.6;
+    lambda 0.004; 
+}
+open 
+{ 
+    De 3e-6; 
+    ke 0.6;  
+    lambda 0.004; }
+mud   
+{ 
+    De 4e-7; 
+    ke 1.1;  
+    lambda 0.008; 
+}
+water 
+{ 
+    De 3e-6; 
+    ke 0.6;  
+    lambda 0.004; 
+}
+// ************************************************************************* //
+
+
